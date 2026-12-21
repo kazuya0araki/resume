@@ -1,6 +1,6 @@
 # Resume
 
-Since *July 1st, 2026*
+Since *December 18th, 2026*
 
 [Japanese Resume is here.](./README.md)
 
@@ -24,7 +24,7 @@ Tokyo, Japan
 
 ### SNS etc.
 
-[![kazuya_araki_jp](https://img.shields.io/badge/X(twitter)-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/kazuya_araki_jp)
+[![kazuya_araki_jp](https://img.shields.io/badge/X(twitter)-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/kazuya_araki_jp)
 [![kazuya0araki](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kazuya0araki)
 [![Kazuya_Araki_Tokyo](https://img.shields.io/badge/Qiita-55C500?style=for-the-badge&logo=qiita&logoColor=white)](https://qiita.com/Kazuya_Araki_Tokyo)
 [![jedi_trickstar](https://img.shields.io/badge/Note-000?style=for-the-badge&logo=note&logoColor=white)](https://note.com/jedi_trickstar)
@@ -43,11 +43,12 @@ Tokyo, Japan
 |---|---|
 |May 2007 ~ August 2013|[AROUSE SYSTEM Co., Ltd.(Merged into Lans Tech Co., Ltd)](https://lanstech.co.jp/2025/06/02/%e5%90%88%e4%bd%b5%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/)|
 |September 2013 ~ April 2017|Legend Applications, Inc. formerly known as [LaKeel, Inc](https://www.lakeel.com/ja/index.html)|
-|May 2017 ~ March 2020|[BizReach, Inc.](http://www.bizreach.co.jp/)|
+|May 2017 ~ March 2020|[BizReach, Inc.](https://www.bizreach.co.jp/)|
 |March 2020 ~ September 2024|[Eureka, Inc.](https://eure.jp/)|
 |February 2023 ~ Currently|nobody(Sole Proprietorship)|
-|October 2024 ~ March 2026|[BizReach, Inc.](http://www.bizreach.co.jp/)|
-|March 2026 ~ Currently|[Fez, Inc.](https://fez-inc.jp/)|
+|October 2024 ~ March 2026|[BizReach, Inc.](https://www.bizreach.co.jp/)|
+|March 2026 ~ December 2026|[Fez, Inc.](https://fez-inc.jp/)|
+|December 2026 ~ Currently|[URUMO Inc.](https://urumo.co.jp/)(Renamed from Fez, Inc.)|
 
 ### Detail
 
@@ -92,7 +93,7 @@ Tokyo, Japan
 |January 2021 ~ December 2021|BI Team|Data Analyst and Data Engineer|- KPI monitoring environment development<br>- Enhancement of health check reports(migration to Tableau, performance improvement, operational improvement)<br>- Safety Project|
 |January 2022 ~ March 2022|BI Team|Data Analyst and Data Engineer|- Building a new data analysis infrastructure<br>- Safety Project|
 |April 2022 ~ January 2023|BI Team|Data Analyst and Data Engineer|- Building a new data analysis infrastructure<br>- Pairs Core Dashboard Project|
-|February 2023 ~ December 2023|Data Management Team|Data Engineer|- Data analysis infrastructure management<br>- Log infrastructure renewal Project<br>- Looker Studio operational design|
+|February 2023 ~ December 2023|Data Management Team|Data Engineer|- Data analysis infrastructure management<br>- Log infrastructure renewal Project<br>- Looker Studio(now Data Studio) operational design|
 |January 2024 ~ September 2024|BI Team Data Enabling|Data Engineer and Analytics Engineer|- Improved operational efficiency of data analysis infrastructure<br>- Migration from Apps Script to dbt<br>- dbt operational improvements<br>- BI tool operation redesign|
 
 #### BizReach, Inc.
@@ -107,7 +108,7 @@ Tokyo, Japan
 |Term|Contents|
 |---|---|
 |February 2023 ~ December 2023|Operation and maintenance of data analysis environment|
-|October 2023 ~ December 2024|Data Mart creation, Looker Studio Report creation|
+|October 2023 ~ December 2024|Data Mart creation, Looker Studio(now Data Studio) Report creation|
 |May 2024 ~ June 2025|Python System Development|
 |May 2025 ~ June 2025|Project Promotion Support|
 |June 2025 ~ December 2025|Personal Development (Python Plugin)|
@@ -121,7 +122,15 @@ Tokyo, Japan
 |Term|Organization|Role|Contents|
 |---|---|---|---|
 |March 2026 ~ June 2026|Data Technology Development Department, Data Infrastructure Group|Data Engineer|Urumo Data Infrastructure Management and Operations|
-|July 2026 ~ Currently|Platform Development Department, Data Platform Group|Data Engineer|- Urumo Data Infrastructure Management and Operations<br>- Engineer Recruitment(Hiring Manager)|
+|July 2026 ~ December 2026|Platform Development Department, Data Platform Group|Data Engineer|- Urumo Data Infrastructure Management and Operations<br>- Engineer Recruitment(Hiring Manager)|
+
+#### URUMO Inc.
+
+|Term|Organization|Role|Contents|
+|---|---|---|---|
+|December 2026|Platform Development Department, Data Platform Group|Data Engineer|- URUMO Data Infrastructure Management and Operations<br>- Engineer Recruitment(Hiring Manager)|
+|January 2027 ~ Currently|Business Development Division, Business Development Department 1, Data Development Group|Group Manager, Data Engineer|- URUMO Data Utilization<br>- New Business Exploration<br>- Data Requirements Definition Support<br>- URUMO Data Solution Update Planning<br>- Core Technology Research<br>- Engineer Recruitment(Hiring Manager)|
+
 
 ## Qualifications
 
@@ -243,20 +252,19 @@ Tokyo, Japan
   - CloudWatch
 - [Google Cloud](https://cloud.google.com)
   - AI and Machine Learning
-    - [Gemini Enterprise Agent Platform](https://cloud.google.com/products/gemini-enterprise-agent-platform)
+    - [Gemini Enterprise Agent Platform](https://cloud.google.com/gemini/platform)
   - Business Intelligence
     - [Looker](https://cloud.google.com/looker)
     - [Data Studio](https://cloud.google.com/data-studio)
   - Compute
-    - [Compute Engine](https://cloud.google.com/compute/)
+    - [Compute Engine](https://cloud.google.com/products/compute)
     - [Cloud Run](https://cloud.google.com/run)
     - [App Engine](https://cloud.google.com/appengine/)
   - Containers
     - [Cloud Run](https://cloud.google.com/run)
-    - [Artifact Registry](https://docs.cloud.google.com/artifact-registry)
+    - [Artifact Registry](https://docs.cloud.google.com/artifact-registry/docs)
   - Data Analytics
     - [BigQuery](https://cloud.google.com/bigquery/)
-    - [Dataflow](https://cloud.google.com/dataflow/)
     - [Managed Service for Apache Airflow](https://cloud.google.com/products/managed-service-for-apache-airflow)
     - [Knowledge Catalog](https://cloud.google.com/products/knowledge-catalog)
     - [Pub/Sub](https://cloud.google.com/pubsub/)
@@ -266,18 +274,18 @@ Tokyo, Japan
     - [Bigtable](https://cloud.google.com/bigtable)
     - [Cloud SQL](https://cloud.google.com/sql)
   - Developer Tools
-    - [Artifact Registry](https://docs.cloud.google.com/artifact-registry)
-    - [Cloud Scheduler](https://docs.cloud.google.com/scheduler)
-    - [Gemini Code Assist](https://cloud.google.com/products/gemini/code-assist)
+    - [Artifact Registry](https://docs.cloud.google.com/artifact-registry/docs)
+    - [Cloud Scheduler](https://docs.cloud.google.com/scheduler/docs)
+    - [Antigravity](https://antigravity.google/)
     - [Cloud SDK](https://cloud.google.com/sdk)
   - Integration Services
-    - [Cloud Scheduler](https://docs.cloud.google.com/scheduler)
+    - [Cloud Scheduler](https://docs.cloud.google.com/scheduler/docs)
     - [Pub/Sub](https://cloud.google.com/pubsub/)
     - [Workflows](https://cloud.google.com/workflows)
     - [Managed Service for Apache Spark](https://cloud.google.com/products/managed-service-for-apache-spark)
     - [Managed Service for Apache Airflow](https://cloud.google.com/products/managed-service-for-apache-airflow)
   - Management Tools
-    - [Cloud IAM](https://cloud.google.com/iam/)
+    - [Cloud IAM](https://cloud.google.com/products/iam)
     - [Observability](https://cloud.google.com/products/observability)
   - Migration
     - [Database Migration Service](https://cloud.google.com/database-migration)
@@ -285,22 +293,22 @@ Tokyo, Japan
     - [Storage Transfer Service](https://cloud.google.com/storage-transfer-service)
   - Networking
     - [Virtual Private Cloud (VPC)](https://cloud.google.com/vpc)
-      - [VPC Service Control](https://cloud.google.com/vpc-service-controls/)
-      - [Access Context Manager](https://cloud.google.com/access-context-manager/docs)
+      - [VPC Service Control](https://cloud.google.com/security/vpc-service-controls)
+      - [Access Context Manager](https://docs.cloud.google.com/access-context-manager/docs)
   - Operations
     - [Cloud Logging](https://cloud.google.com/logging/)
-    - [Cloud Trace](https://cloud.google.com/trace/)
+    - [Cloud Trace](https://docs.cloud.google.com/trace/docs)
     - [Cloud Monitoring](https://cloud.google.com/monitoring/)
   - Productivity and Collaboration
     - [AppSheet](https://about.appsheet.com/home/)
     - [Google Workspace](https://workspace.google.com/enterprise)
   - Security and Identity
-    - [Cloud IAM](https://cloud.google.com/iam/)
+    - [Cloud IAM](https://cloud.google.com/products/iam)
     - [Cloud Key Management](https://cloud.google.com/security/products/security-key-management)
   - Serverless
     - [Cloud Run](https://cloud.google.com/run)
     - [App Engine](https://cloud.google.com/appengine/)
-    - [Cloud Run functions](https://cloud.google.com/run/docs/functions/)
+    - [Cloud Run functions](https://cloud.google.com/functions)
     - [Workflows](https://cloud.google.com/workflows)
   - Storage
     - [Cloud Storage](https://cloud.google.com/storage/)
@@ -311,7 +319,7 @@ Tokyo, Japan
   - Databases
     - [Azure Database for PostgreSQL](https://azure.microsoft.com/en-us/products/postgresql/)
 - [さくらのクラウド](https://cloud.sakura.ad.jp/)
-- [TREASURE DATA](https://www.treasuredata.co.jp/)
+- [TREASURE DATA](https://www.treasure.ai/ja/)
 
 ### IDEs
 
@@ -322,7 +330,7 @@ Tokyo, Japan
 - [Android Studio](https://developer.android.com/studio)
 - [Visual Studio](https://visualstudio.microsoft.com/)
 - [Visual Studio Code](https://code.visualstudio.com/)
-- [SQL Server Management Studio(SSMS)](https://docs.microsoft.com/ja-jp/sql/ssms/download-sql-server-management-studio-ssms)
+- [SQL Server Management Studio(SSMS)](https://learn.microsoft.com/ja-jp/ssms/install/install)
 - [PyCharm](https://www.jetbrains.com/pycharm/)
 - [Cursor](https://cursor.com)
 - [Antigravity IDE](https://antigravity.google/product/antigravity-ide)
@@ -333,7 +341,7 @@ Tokyo, Japan
   - [Tableau](https://www.tableau.com/)
   - [Power BI](https://powerbi.microsoft.com/en-us/)
   - [Looker](https://cloud.google.com/looker)
-  - [Looker Studio / Looker Studio Pro](https://cloud.google.com/looker-studio)
+  - [Data Studio / Data Studio Pro](https://cloud.google.com/data-studio)
   - [redash](https://redash.io/)
   - [Apache Superset](https://superset.apache.org/)
   - [Preset](https://preset.io/)
@@ -345,7 +353,7 @@ Tokyo, Japan
   - [Sigma](https://www.sigmacomputing.com/)
 - ELT
   - [dbt Core / Platform / Fusion](https://www.getdbt.com/)
-  - [Talend by Qlik](https://www.talend.com/products/talend-open-studio/)
+  - [Talend by Qlik](https://www.qlik.com/us/di/products/qlik-talend-cloud)
   - [dlt](https://dlthub.com/)
 - Workflow, Orchestration
   - [Jenkins](https://www.jenkins.io/)
@@ -419,6 +427,7 @@ As a matter of course, doing improvement and growth.
 |April 24th, 2023|[Tableau Users Group](https://speakerdeck.com/kazuya_araki_tokyo/tableaushi-li-shao-jie-and-ke-ti-gong-you)|[Tableau Case Studies & Challenge Sharing](https://speakerdeck.com/kazuya_araki_tokyo/tableaushi-li-shao-jie-and-ke-ti-gong-you)|
 |April 15th, 2024|[Tableau User Only】IT Service Meet up](https://speakerdeck.com/kazuya_araki_tokyo/tableau-case-study-of-eureka)|[Tableau Case Study of Eureka](https://speakerdeck.com/kazuya_araki_tokyo/tableau-case-study-of-eureka)|
 |November 23rd, 2024|DATA Saber Conference 2024| |
+|November 11th, 2026|[Tokyo dbt Meetup #22](https://www.meetup.com/ja-jp/tokyo-dbt-meetup/events/316908519/)|[The Present and Future of the Data Infrastructure Supporting Retail Media in Tokyo dbt Meetup #22](https://www.docswell.com/s/kazuya_araki_jp/ZDMXLW-2026-11-11-tokyo-dbt-meetup-22)|
 
 ### Media and blog postings
 
@@ -434,6 +443,10 @@ As a matter of course, doing improvement and growth.
 |July 25th, 2022|[#7: The Importance of Discarding Reports and Dashboards - BI Tool Tricks, by BI Tool Users, for BI Tool Users](https://data.wingarc.com/all-about_bitool_07-43472)|
 |October 25th, 2023|[Best of Tableau Web #October, 2023](https://www.salesforce.com/jp/blog/jp-best-of-tableau-web-202310/)|
 |December 8th, 2023|[BigQuery White Magician](https://medium.com/eureka-engineering/bigquery-white-magician-a718e5dc8818)|
+|June 10th, 2026|[Introducing Dependabot \~The Road to Automating Dependency Updates\~](https://zenn.dev/urumo_tech/articles/20260610__fez_tech__dependabot)|
+|October 8th, 2026|[CodeRabbit User Group Tokyo #4 Event Report](https://zenn.dev/urumo_tech/articles/20261008__fez_tech__coderabbit_ug_tokyo_4)|
+|December 1st, 2026|[Tech PR in the Age of AI, and Why We Should Train Our Writing and Reading Skills](https://zenn.dev/urumo_tech/articles/20261201__fez_tech__advent_calendar)|
+|December 18th, 2026|[Taking on a Lakehouse Architecture \~Planning\~](https://zenn.dev/urumo_tech/articles/20261218__urumo_tech__advent_calendar)|
 
 ### Books
 
@@ -477,7 +490,7 @@ Most recently, I have been engaged in the following activities related to digita
     - Tableau Server
     - Tableau Cloud
   - Google
-    - Looker Studio
+    - Data Studio / Data Studio Pro
     - BigQuery
 
 #### Data × Engineering × Education = IT Training for non-Engineer

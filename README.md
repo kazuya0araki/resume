@@ -1,6 +1,6 @@
 # 職務経歴書
 
-*2026年07月01日*現在
+*2026年12月18日*現在
 
 [英語版職務経歴書はこちら](./README_EN.md)
 
@@ -24,7 +24,7 @@
 
 ### SNS etc.
 
-[![kazuya_araki_jp](https://img.shields.io/badge/X(twitter)-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/kazuya_araki_jp)
+[![kazuya_araki_jp](https://img.shields.io/badge/X(twitter)-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/kazuya_araki_jp)
 [![kazuya0araki](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kazuya0araki)
 [![Kazuya_Araki_Tokyo](https://img.shields.io/badge/Qiita-55C500?style=for-the-badge&logo=qiita&logoColor=white)](https://qiita.com/Kazuya_Araki_Tokyo)
 [![jedi_trickstar](https://img.shields.io/badge/Note-000?style=for-the-badge&logo=note&logoColor=white)](https://note.com/jedi_trickstar)
@@ -43,11 +43,12 @@
 |---|---|
 |2007年05月 ~ 2013年08月|[アロウズ・システム株式会社(株式会社ランステックに吸収合併)](https://lanstech.co.jp/2025/06/02/%e5%90%88%e4%bd%b5%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/)|
 |2013年09月 ~ 2017年04月|株式会社レジェンド・アプリケーションズ(現、[株式会社ラキール](https://www.lakeel.com/ja/index.html))|
-|2017年05月 ~ 2020年03月|[株式会社ビズリーチ](http://www.bizreach.co.jp/)|
+|2017年05月 ~ 2020年03月|[株式会社ビズリーチ](https://www.bizreach.co.jp/)|
 |2020年03月 ~ 2024年09月|[株式会社エウレカ](https://eure.jp/)|
 |2023年02月 ~ 現在|nobody(個人事業)|
-|2024年10月 ~ 2026年03月|[株式会社ビズリーチ](http://www.bizreach.co.jp/)|
-|2026年03月 ~ 現在|[株式会社フェズ](https://fez-inc.jp/)|
+|2024年10月 ~ 2026年03月|[株式会社ビズリーチ](https://www.bizreach.co.jp/)|
+|2026年03月 ~ 2026年12月|[株式会社フェズ](https://fez-inc.jp/)|
+|2026年12月 ~ 現在|[URUMO株式会社](https://urumo.co.jp/)(株式会社フェズから社名変更)|
 
 ### 詳細
 
@@ -92,7 +93,7 @@
 |2021年01月 ~ 2021年12月|BI Team|Data Analyst and Data Engineer|- KPIモニタリング環境整備<br>- ヘルスチェック用レポートのエンハンス(Tableau化、パフォーマンス改善、運用改善)<br>- Safety Project|
 |2022年01月 ~ 2022年03月|BI Team|Data Analyst and Data Engineer|- 新データ分析基盤構築<br>- Safety Project|
 |2022年04月 ~ 2023年01月|BI Team|Data Analyst and Data Engineer|- 新データ分析基盤構築<br>- Pairs Core Dashboard Project|
-|2023年02月 ~ 2023年12月|Data Management Team|Data Engineer|- データ分析基盤運用保守<br>- ログ基盤刷新Project<br>- Looker Studio運用設計|
+|2023年02月 ~ 2023年12月|Data Management Team|Data Engineer|- データ分析基盤運用保守<br>- ログ基盤刷新Project<br>- Looker Studio(現、Data Studio)運用設計|
 |2024年01月 ~ 2024年09月|BI Team Data Enabling|Data Engineer and Analytics Engineer|- データ分析基盤運用効率改善<br>- Apps Scriptをdbtに移行<br>- dbt運用改善<br>- BIツール運用再設計|
 
 #### 株式会社ビズリーチ
@@ -107,7 +108,7 @@
 |期間|内容|
 |---|---|
 |2023年02月 ~ 2023年12月|データ分析環境運用保守案件|
-|2023年10月 ~ 2024年12月|Data Mart作成, Looker Studio Report作成案件|
+|2023年10月 ~ 2024年12月|Data Mart作成, Looker Studio(現、Data Studio) Report作成案件|
 |2024年05月 ~ 2025年06月|Pythonシステム構築案件|
 |2025年05月 ~ 2025年06月|プロジェクト推進支援|
 |2025年06月 ~ 2025年12月|個人開発(Pythonプラグイン)|
@@ -121,7 +122,15 @@
 |期間|所属組織|職位|内容|
 |---|---|---|---|
 |2026年03月 ~ 2026年06月|データテクノロジー開発部 データ基盤グループ|Data Engineer|Urumoデータ基盤管理運用|
-|2026年07月 ~ 現在|プラットフォーム開発部 データプラットフォームグループ|Data Engineer|- Urumoデータ基盤管理運用<br>- エンジニア採用(Hiring Manager)|
+|2026年07月 ~ 2026年12月|プラットフォーム開発部 データプラットフォームグループ|Data Engineer|- Urumoデータ基盤管理運用<br>- エンジニア採用(Hiring Manager)|
+
+#### URUMO株式会社
+
+|期間|所属組織|職位|内容|
+|---|---|---|---|
+|2026年12月|プラットフォーム開発部 データプラットフォームグループ|Data Engineer|- URUMOデータ基盤管理運用<br>- エンジニア採用(Hiring Manager)|
+|2027年01月 ~ 現在|ビジネス開発本部 ビジネス開発1部 データ開発グループ|Group Manager, Data Engineer|- URUMOデータ利活用<br>- 新規事業検討<br>- データ要件定義補助<br>- URUMOデータソリューションアップデート検討<br>- 要素技術検討<br>- エンジニア採用(Hiring Manager)|
+
 
 ## 資格
 
@@ -243,20 +252,19 @@
   - CloudWatch
 - [Google Cloud](https://cloud.google.com)
   - AI and Machine Learning
-    - [Gemini Enterprise Agent Platform](https://cloud.google.com/products/gemini-enterprise-agent-platform)
+    - [Gemini Enterprise Agent Platform](https://cloud.google.com/gemini/platform)
   - Business Intelligence
     - [Looker](https://cloud.google.com/looker)
     - [Data Studio](https://cloud.google.com/data-studio)
   - Compute
-    - [Compute Engine](https://cloud.google.com/compute/)
+    - [Compute Engine](https://cloud.google.com/products/compute)
     - [Cloud Run](https://cloud.google.com/run)
     - [App Engine](https://cloud.google.com/appengine/)
   - Containers
     - [Cloud Run](https://cloud.google.com/run)
-    - [Artifact Registry](https://docs.cloud.google.com/artifact-registry)
+    - [Artifact Registry](https://docs.cloud.google.com/artifact-registry/docs)
   - Data Analytics
     - [BigQuery](https://cloud.google.com/bigquery/)
-    - [Dataflow](https://cloud.google.com/dataflow/)
     - [Managed Service for Apache Airflow](https://cloud.google.com/products/managed-service-for-apache-airflow)
     - [Knowledge Catalog](https://cloud.google.com/products/knowledge-catalog)
     - [Pub/Sub](https://cloud.google.com/pubsub/)
@@ -266,18 +274,18 @@
     - [Bigtable](https://cloud.google.com/bigtable)
     - [Cloud SQL](https://cloud.google.com/sql)
   - Developer Tools
-    - [Artifact Registry](https://docs.cloud.google.com/artifact-registry)
-    - [Cloud Scheduler](https://docs.cloud.google.com/scheduler)
-    - [Gemini Code Assist](https://cloud.google.com/products/gemini/code-assist)
+    - [Artifact Registry](https://docs.cloud.google.com/artifact-registry/docs)
+    - [Cloud Scheduler](https://docs.cloud.google.com/scheduler/docs)
+    - [Antigravity](https://antigravity.google/)
     - [Cloud SDK](https://cloud.google.com/sdk)
   - Integration Services
-    - [Cloud Scheduler](https://docs.cloud.google.com/scheduler)
+    - [Cloud Scheduler](https://docs.cloud.google.com/scheduler/docs)
     - [Pub/Sub](https://cloud.google.com/pubsub/)
     - [Workflows](https://cloud.google.com/workflows)
     - [Managed Service for Apache Spark](https://cloud.google.com/products/managed-service-for-apache-spark)
     - [Managed Service for Apache Airflow](https://cloud.google.com/products/managed-service-for-apache-airflow)
   - Management Tools
-    - [Cloud IAM](https://cloud.google.com/iam/)
+    - [Cloud IAM](https://cloud.google.com/products/iam)
     - [Observability](https://cloud.google.com/products/observability)
   - Migration
     - [Database Migration Service](https://cloud.google.com/database-migration)
@@ -285,22 +293,22 @@
     - [Storage Transfer Service](https://cloud.google.com/storage-transfer-service)
   - Networking
     - [Virtual Private Cloud (VPC)](https://cloud.google.com/vpc)
-      - [VPC Service Control](https://cloud.google.com/vpc-service-controls/)
-      - [Access Context Manager](https://cloud.google.com/access-context-manager/docs)
+      - [VPC Service Control](https://cloud.google.com/security/vpc-service-controls)
+      - [Access Context Manager](https://docs.cloud.google.com/access-context-manager/docs)
   - Operations
     - [Cloud Logging](https://cloud.google.com/logging/)
-    - [Cloud Trace](https://cloud.google.com/trace/)
+    - [Cloud Trace](https://docs.cloud.google.com/trace/docs)
     - [Cloud Monitoring](https://cloud.google.com/monitoring/)
   - Productivity and Collaboration
     - [AppSheet](https://about.appsheet.com/home/)
     - [Google Workspace](https://workspace.google.com/enterprise)
   - Security and Identity
-    - [Cloud IAM](https://cloud.google.com/iam/)
+    - [Cloud IAM](https://cloud.google.com/products/iam)
     - [Cloud Key Management](https://cloud.google.com/security/products/security-key-management)
   - Serverless
     - [Cloud Run](https://cloud.google.com/run)
     - [App Engine](https://cloud.google.com/appengine/)
-    - [Cloud Run functions](https://cloud.google.com/run/docs/functions/)
+    - [Cloud Run functions](https://cloud.google.com/functions)
     - [Workflows](https://cloud.google.com/workflows)
   - Storage
     - [Cloud Storage](https://cloud.google.com/storage/)
@@ -311,7 +319,7 @@
   - Databases
     - [Azure Database for PostgreSQL](https://azure.microsoft.com/en-us/products/postgresql/)
 - [さくらのクラウド](https://cloud.sakura.ad.jp/)
-- [TREASURE DATA](https://www.treasuredata.co.jp/)
+- [TREASURE DATA](https://www.treasure.ai/ja/)
 
 ### IDEs
 
@@ -322,7 +330,7 @@
 - [Android Studio](https://developer.android.com/studio)
 - [Visual Studio](https://visualstudio.microsoft.com/)
 - [Visual Studio Code](https://code.visualstudio.com/)
-- [SQL Server Management Studio(SSMS)](https://docs.microsoft.com/ja-jp/sql/ssms/download-sql-server-management-studio-ssms)
+- [SQL Server Management Studio(SSMS)](https://learn.microsoft.com/ja-jp/ssms/install/install)
 - [PyCharm](https://www.jetbrains.com/pycharm/)
 - [Cursor](https://cursor.com)
 - [Antigravity IDE](https://antigravity.google/product/antigravity-ide)
@@ -333,7 +341,7 @@
   - [Tableau](https://www.tableau.com/)
   - [Power BI](https://powerbi.microsoft.com/en-us/)
   - [Looker](https://cloud.google.com/looker)
-  - [Looker Studio / Looker Studio Pro](https://cloud.google.com/looker-studio)
+  - [Data Studio / Data Studio Pro](https://cloud.google.com/data-studio)
   - [redash](https://redash.io/)
   - [Apache Superset](https://superset.apache.org/)
   - [Preset](https://preset.io/)
@@ -345,7 +353,7 @@
   - [Sigma](https://www.sigmacomputing.com/)
 - ELT
   - [dbt Core / Platform / Fusion](https://www.getdbt.com/)
-  - [Talend by Qlik](https://www.talend.com/products/talend-open-studio/)
+  - [Talend by Qlik](https://www.qlik.com/us/di/products/qlik-talend-cloud)
   - [dlt](https://dlthub.com/)
 - Workflow, Orchestration
   - [Jenkins](https://www.jenkins.io/)
@@ -419,6 +427,7 @@ QCDSを当たり前に体現する
 |2023年04月24日|[Tableauユーザー会](https://speakerdeck.com/kazuya_araki_tokyo/tableaushi-li-shao-jie-and-ke-ti-gong-you)|[Tableau事例紹介 & 課題共有](https://speakerdeck.com/kazuya_araki_tokyo/tableaushi-li-shao-jie-and-ke-ti-gong-you)|
 |2024年04月15日|[Tableau ユーザー向け】ITサービス Meet up](https://speakerdeck.com/kazuya_araki_tokyo/tableau-case-study-of-eureka)|[Tableau事例紹介 / Tableau Case Study of Eureka](https://speakerdeck.com/kazuya_araki_tokyo/tableau-case-study-of-eureka)|
 |2024年11月23日|DATA Saber Conference 2024| |
+|2026年11月11日|[Tokyo dbt Meetup #22](https://www.meetup.com/ja-jp/tokyo-dbt-meetup/events/316908519/)|[リテールメディアを支えるデータ基盤の現在と未来のお話 in Tokyo dbt Meetup #22](https://www.docswell.com/s/kazuya_araki_jp/ZDMXLW-2026-11-11-tokyo-dbt-meetup-22)|
 
 ### メディア、ブログ掲載
 
@@ -434,6 +443,10 @@ QCDSを当たり前に体現する
 |2022年07月25日|[第7回 レポート・ダッシュボードの断捨離の重要性 - BIツールユーザーによる、BIツールユーザーのための、BIツールのトリセツ](https://data.wingarc.com/all-about_bitool_07-43472)|
 |2023年10月25日|[Best of Tableau Web 2023年10月号](https://www.salesforce.com/jp/blog/jp-best-of-tableau-web-202310/)|
 |2023年12月08日|[BigQueryの白魔術師がdbtという最強クラスの触媒を用いていい感じに世界を救う方法](https://medium.com/eureka-engineering/bigquery-white-magician-a718e5dc8818)|
+|2026年06月10日|[Dependabot導入 \~依存ライブラリの更新を自動化するまでの道のり\~](https://zenn.dev/urumo_tech/articles/20260610__fez_tech__dependabot)|
+|2026年10月08日|[CodeRabbit User Group Tokyo #4 イベントレポート](https://zenn.dev/urumo_tech/articles/20261008__fez_tech__coderabbit_ug_tokyo_4)|
+|2026年12月01日|[大AI時代だからこそ考える技術広報と、書く力・読む力を鍛える意味](https://zenn.dev/urumo_tech/articles/20261201__fez_tech__advent_calendar)|
+|2026年12月18日|[Lakehouse構成への挑戦 \~計画編\~](https://zenn.dev/urumo_tech/articles/20261218__urumo_tech__advent_calendar)|
 
 ### 著書
 
@@ -477,7 +490,7 @@ QCDSを当たり前に体現する
     - Tableau Server
     - Tableau Cloud
   - Google
-    - Looker Studio
+    - Data Studio / Data Studio Pro
     - BigQuery
 
 #### データ × エンジニアリング × 教育 = 非エンジニアに対してのテクノロジー教育
